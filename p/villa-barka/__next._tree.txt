@@ -1,0 +1,8 @@
+:HL["/villa-barka/_next/static/chunks/1-wdrnclr4r48.css","style"]
+:HL["/villa-barka/projects/villa-barka/config.json","fetch",{"crossOrigin":""}]
+:HL["/villa-barka/projects/villa-barka/media/stills/building.avif","image",{"type":"image/avif","media":"(orientation: landscape)"}]
+:HL["/villa-barka/projects/villa-barka/media/stills/building-portrait.avif","image",{"type":"image/avif","media":"(orientation: portrait)"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"villa-barka","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"p","h":262240,"c":"$Q2"}]]
+0:{"b":"gyxbTRP2cjgr2ug25Z94g","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

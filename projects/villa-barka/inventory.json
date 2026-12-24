@@ -1,0 +1,42 @@
+{
+ "projectId": "villa-barka",
+ "updatedAt": "2026-12-24T05:14:14.404Z",
+ "statuses": [
+  {
+   "key": "concept",
+   "label": {
+    "ar": "تصميم مبدئي",
+    "en": "Concept design"
+   },
+   "color": "#d0aa78",
+   "clickable": true,
+   "countsAsAvailable": true
+  }
+ ],
+ "units": [
+  {
+   "nodeId": "floor-G",
+   "status": "concept",
+   "price": null,
+   "priceMode": "onRequest",
+   "viewTags": [],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "floor-1",
+   "status": "concept",
+   "price": null,
+   "priceMode": "onRequest",
+   "viewTags": [],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "floor-R",
+   "status": "concept",
+   "price": null,
+   "priceMode": "onRequest",
+   "viewTags": [],
+   "isPlaceholder": true
+  }
+ ]
+}
